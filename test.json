@@ -1,0 +1,230 @@
+{
+  "/": [
+    "Home",
+    "Home",
+    "/api/products",
+    1
+  ],
+  "/welcome": [
+    "welcome",
+    "welcome",
+    "/api/auth",
+    1
+  ],
+  "/welcome.html": [
+    "welcome",
+    "welcome",
+    "/api/auth",
+    1
+  ],
+  "/qrcode": [
+    "qrcode",
+    "qrcode",
+    "/api/barcode",
+    1
+  ],
+  "/suppliers": [
+    "suppliers",
+    "suppliers",
+    "/api/categories",
+    1
+  ],
+  "/get-product": [
+    "get_product",
+    "get product",
+    "/api/products",
+    1
+  ],
+  "/get-product.html": [
+    "get_product",
+    "get product",
+    "/api/products",
+    1
+  ],
+  "/products": [
+    "products",
+    "products",
+    "/api/barcode",
+    1
+  ],
+  "/workspace.html": [
+    "workspace",
+    "workspace",
+    "NULL",
+    1
+  ],
+  "/Barcode.html": [
+    "Barcode",
+    "Barcode",
+    "/api/barcode",
+    1
+  ],
+  "/Supplier.html": [
+    "Supplier",
+    "Supplier",
+    "/api/categories",
+    1
+  ],
+  "/Location.html": [
+    "Location",
+    "Location",
+    "/api/auth",
+    1
+  ],
+  "/Category.html": [
+    "Category",
+    "Category",
+    "/api/categories",
+    1
+  ],
+  "/Brand.html": [
+    "Brand",
+    "Brand",
+    "/api/categories",
+    1
+  ],
+  "/Username.html": [
+    "Username",
+    "Username",
+    "/api/products",
+    1
+  ],
+  "/Barcode2.html": [
+    "Barcode2",
+    "Barcode2",
+    "/api/products",
+    1
+  ],
+  "/Supplier2.html": [
+    "Supplier2",
+    "Supplier2",
+    "/api/products",
+    1
+  ],
+  "/Location2.html": [
+    "Location2",
+    "Location2",
+    "/api/products",
+    1
+  ],
+  "/Category2.html": [
+    "Category2",
+    "Category2",
+    "/api/products",
+    1
+  ],
+  "/Brand2.html": [
+    "Brand2",
+    "Brand2",
+    "/api/products",
+    1
+  ],
+  "/Username2.html": [
+    "Username2",
+    "Username2",
+    "/api/products",
+    1
+  ],
+  "/index.html": [
+    "index",
+    "index",
+    "/api/categories",
+    1
+  ],
+  "/login.html": [
+    "login",
+    "login",
+    "/api/usertypes",
+    1
+  ],
+  "/print-sheet.html": [
+    "print_sheet",
+    "print sheet",
+    "NULL",
+    1
+  ],
+  "#SaleDetails": [
+    "SaleDetails",
+    "Sale Details",
+    "/api/sales",
+    1
+  ],
+  "#ProfitLoss": [
+    "ProfitLoss",
+    "Profit Loss",
+    "/api/sales",
+    1
+  ],
+  "#StockReport": [
+    "StockReport",
+    "Stock Report",
+    "/api/sales",
+    1
+  ],
+  "#ProductDetails": [
+    "ProductDetails",
+    "Product Details",
+    "/api/sales",
+    1
+  ],
+  "#BatchDetails": [
+    "BatchDetails",
+    "Batch Details",
+    "/api/sales",
+    1
+  ],
+  "#Supplier2": [
+    "Supplier2",
+    "Supplier2",
+    "/api/products",
+    1
+  ],
+  "#Supplier": [
+    "Supplier",
+    "Supplier",
+    "/api/categories",
+    1
+  ],
+  "#Location": [
+    "Location",
+    "Location",
+    "/api/auth",
+    1
+  ],
+  "#Category": [
+    "Category",
+    "Category",
+    "/api/categories",
+    1
+  ],
+  "#Brand": [
+    "Brand",
+    "Brand",
+    "/api/categories",
+    1
+  ],
+  "#Username": [
+    "Username",
+    "Username",
+    "/api/products",
+    1
+  ],
+  "#AddScreen": [
+    "AddScreen",
+    "Add Screen",
+    "/api/screen-access",
+    0
+  ],
+  "#Barcode": [
+    "Barcode",
+    "Barcode",
+    "/api/barcode",
+    1
+  ],
+  "#SaleProduct": [
+    "SaleProduct",
+    "Sale Product",
+    "/api/screen-access",
+    1
+  ]
+}

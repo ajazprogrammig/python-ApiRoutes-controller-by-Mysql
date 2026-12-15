@@ -1,0 +1,1 @@
+-- All routes and browser screens are already inserted in screen_access for user_type = 3.
