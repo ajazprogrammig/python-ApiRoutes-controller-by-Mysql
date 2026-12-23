@@ -3,7 +3,7 @@ from pathlib import Path
 import mysql.connector
 
 # 1. Configuration
-USER_TYPE = 3  # 1 = Admin, 2 = mpos, 3 = super admin
+USER_TYPE = 3 # 1 = Admin, 2 = mpos, 3 = super admin
 PROJECT_ROOT = Path(r"C:\Users\ccs\Desktop\multipal qR sacner\cmart_v1")
 OUTPUT_SQL_FILE = Path(r"output\browser_screen_access_insert.sql")
 
